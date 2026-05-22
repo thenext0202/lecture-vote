@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#4F46E5">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="강의 투표">
+  <title>강의 투표</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/svg+xml" href="icon.svg">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>강의 투표</h1>
+      <p class="subtitle">어떤 강의를 듣고 싶으신가요?</p>
+    </header>
+
+    <section id="vote-screen" class="screen">
+      <div class="options">
+        <button class="option-btn" data-option="웹사이트">
+          <span class="option-icon" aria-hidden="true">🌐</span>
+          <span class="option-label">웹사이트</span>
+        </button>
+        <button class="option-btn" data-option="앱">
+          <span class="option-icon" aria-hidden="true">📱</span>
+          <span class="option-label">앱</span>
+        </button>
+        <button class="option-btn" data-option="프로그램">
+          <span class="option-icon" aria-hidden="true">💻</span>
+          <span class="option-label">프로그램</span>
+        </button>
+      </div>
+    </section>
+
+    <section id="loading-screen" class="screen hidden">
+      <div class="spinner" aria-hidden="true"></div>
+      <p class="loading-text">투표 전송 중...</p>
+    </section>
+
+    <section id="done-screen" class="screen hidden">
+      <div class="check-icon" aria-hidden="true">
+        <svg viewBox="0 0 52 52" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="26" cy="26" r="25" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M14 27 L23 36 L39 18"/>
+        </svg>
+      </div>
+      <h2>투표 완료</h2>
+      <p class="done-sub">참여해주셔서 감사합니다.</p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
